@@ -805,3 +805,28 @@ header nav { align-items: center; }
   margin: 0 0 10px;
 }
 #about .outside-engineering p { margin-bottom: 0; }
+
+/* Consistent About link spacing and directional arrows. */
+#about .about-links {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: start;
+  gap: 18px;
+  margin: 24px 0 0;
+}
+#about .about-links > a {
+  display: inline-flex;
+  align-items: center;
+  gap: .6rem;
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.6;
+}
+#about .about-links .link-label { margin: 0; }
+#about .about-links .linkedin-link .link-label {
+  display: inline-flex;
+  align-items: center;
+  gap: .55rem;
+}
+#about .about-links .link-arrow { flex: 0 0 auto; margin: 0; }
