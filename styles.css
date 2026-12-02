@@ -767,3 +767,41 @@ header nav { align-items: center; }
   .academic-prize.certificate-awaiting-upload { grid-template-columns: minmax(0,1fr); }
   .home-prize-link { font-size: .85rem; }
 }
+
+
+/* Two balanced before-and-after photos for the November moustache fundraiser. */
+.fundraising-page .challenge-card .moustache-gallery {
+  max-width: 760px;
+  align-items: start;
+}
+.fundraising-page .challenge-card .moustache-gallery .timeline-gallery-item img {
+  height: clamp(230px, 33vw, 350px);
+  object-fit: contain;
+  object-position: center;
+  background: #f7f3fa;
+}
+.fundraising-page .challenge-card .moustache-gallery figcaption {
+  margin: 10px 2px 0;
+  font-size: .82rem;
+  line-height: 1.5;
+}
+@media (max-width: 520px) {
+  .fundraising-page .challenge-card .moustache-gallery {
+    grid-template-columns: repeat(2, minmax(0,1fr));
+    gap: 10px;
+  }
+  .fundraising-page .challenge-card .moustache-gallery .timeline-gallery-item img {
+    height: 225px;
+  }
+}
+/* Keep personal interests a small addition to the engineering-focused About section. */
+#about .outside-engineering {
+  margin: 28px 0 10px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+}
+#about .outside-engineering h3 {
+  font-size: 1.16rem;
+  margin: 0 0 10px;
+}
+#about .outside-engineering p { margin-bottom: 0; }
