@@ -447,6 +447,7 @@ header nav { align-items: center; }
    Navy and restrained red accents are inspired by the user's alma mater.
    The University crest and logo are intentionally not reproduced.
    --------------------------------------------- */
+.home-projects,
 .projects-page {
   --ink: #051435;
   --muted: #4d5e71;
@@ -459,6 +460,17 @@ header nav { align-items: center; }
   --project-navy: #051435;
   --project-blue: #003a65;
   --project-red: #da1a35;
+}
+.home-projects {
+  background: #f3f7fb;
+  color: var(--project-navy);
+}
+.home-projects .eyebrow { color: #a31333; }
+.home-projects .card { border-left: 4px solid var(--project-red); }
+.home-projects .card h3 { color: var(--project-blue); }
+.home-projects .card .project-mark { background: #e8eff7; }
+.home-projects a:focus-visible { outline-color: var(--project-red); }
+.projects-page {
   background: #ffffff;
 }
 .projects-page header { background: rgba(255,255,255,.97); border-bottom: 1px solid #d9e2ec; }
